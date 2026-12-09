@@ -54,3 +54,8 @@ function getproductsbysize(all_products, size ){
 
 let avail_size=getproductsbysize(products, "M");
 console.log(`available items of this size are ${avail_size.length}`);
+
+
+function greet(){
+    console.log("we done coding in js today")
+}
