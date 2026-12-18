@@ -59,3 +59,14 @@ console.log(`available items of this size are ${avail_size.length}`);
 function greet(){
     console.log("we done coding in js today")
 }
+
+
+// day-3 async 
+
+console.log("1.req aayi: product chaiyeh");
+
+setTimeout(()=>{
+    console.log("db se product aagaye");
+},5000)
+
+console.log("3.db se product bhej diya");
